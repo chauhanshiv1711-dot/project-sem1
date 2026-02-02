@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Skill Swap</title>
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <div class="head-cont">
+            <div class="logo-container">
+                <img src="logo.jpeg" class="logo" alt="Logo">
+                <div class="heading"><h2>SkillSwap</h2></div>
+            </div>
+            <nav>
+               <ul id="nav-link">
+                  <li><a href="#home">Home</a></li>
+                  <li><a href="#addSkill">Add Skill</a></li>
+                  <li><a href="#matches">Matches</a></li>
+               </ul>
+             </nav>
+            
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <h1>Exchange Skills with your Neighbors</h1>
+        <p>Teach what you know. Learn what you don't. No money, only skills!</p>
+        <a class="btn" href="#addSkill">Get Started</a>
+    </section>
+
+    <!-- ADD SKILL FORM -->
+    <section id="addSkill" class="form-section">
+        <h2>Add Your Skills</h2>
+
+        <form id="skillForm">
+            <input type="text" id="name" placeholder="Your Name" required>
+            <input type="text" id="teachSkill" placeholder="Skill You Can Teach" required>
+            <input type="text" id="learnSkill" placeholder="Skill You Want to Learn" required>
+            <button type="submit" class="btn"><a href="skill saved sucessfully.html">Add Skill</a></button>
+        </form>
+    </section>
+
+    <!-- MATCHES SECTION -->
+    <section id="matches" class="match-section">
+        <h2>Skill Matches</h2>
+        <div id="matchList"></div>
+    </section>
+    <footer>
+<div class="container">
+<div style="display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap">
+<div>
+<strong>SkillSwap</strong> — Learn and teach with neighbours.
+</div>
+<div class="small">Need help? <a href="#contact">Contact us</a> • <a href="#privacy">Privacy</a></div>
+</div>
+</div>
+</footer>
+
+    
+</body>
+</html>
